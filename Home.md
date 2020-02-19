@@ -1,1 +1,1 @@
-Welcome to the Portafolio wiki!
+Bitacora de la clase alogirtmos y estructuras de datos 2
