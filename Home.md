@@ -1,1 +1,1 @@
-Bitacora de la clase alogirtmos y estructuras de datos 2
+Bitacora de la clase algoritmos y estructuras de datos 2
