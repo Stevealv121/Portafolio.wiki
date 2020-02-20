@@ -3,4 +3,4 @@ Bitacora de la clase algoritmos y estructuras de datos 2 2020
 Primer semana
 
 * Febrero 11
-* Febrero 13
+* [Febrero 13](https://github.com/Stevealv121/Portafolio/wiki/Primer-semana#13220)
