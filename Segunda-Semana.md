@@ -12,4 +12,14 @@ malloc
 realloc
 free
 
+20/2/20
+continuacion punteros
+& operator
+* operator
+propiedad: Sharing
+ejemplos ejercicios punteros
+referencias(en c++ conocido como punteros)
+paso de parametros: por valor y referencia
+
+
 
