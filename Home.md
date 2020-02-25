@@ -4,3 +4,7 @@ Primer semana
 
 * Febrero 11
 * [Febrero 13](https://github.com/Stevealv121/Portafolio/wiki/Primer-semana#13220)
+
+Segunda semana
+* Febrero 18
+* Febrero 20
