@@ -3,3 +3,126 @@ Actividad
 
 Pequeña presentación en grupos acerca de los siguientes patrones de diseño:
 
+class diagram realization
+eje:choice block(popup o radiobutton)las dos clases terminan de hacer la implementacion de la interfaz(chioceblock) windows o linux
+
+Diagrama de componentes
+
+Relación entre módulos
+
+Modulo:agrupamiento lógico de clases
+
+Diagrama de producción(deployment diagram)
+
+componentes o paquetes que se debe de instalar a la hora de producción(lanzamiento o mantenimiento)
+
+Diagrama de secuencia
+
+se utiliza para formalizar el comportamiento de ámbito de un sistema, visualización para cumplir las funcionalidades del sistema(historia de usuario)
+eje: watch user relacion entre objetos para completar el funcionamiento del sistema.
+
+patrones de diseño
+
+Regularidad discernible (algo identificable)
+
+solución re utilizable relacionado a software
+Da una guía
+
+*Name
+*Context(problema)
+*Solucion
+*Consequencias
+
+Design pattern books
+
+Categoria
+
+*Proposito: what pattern does en antes de ejecución,creational,structural,behevioral
+*aLCANZE: para clases o para objetos,class, object en tiempo de ejecucion
+
+Creational;proceso de creacion de objetos(prtroceso previo).abstraer el proceso de instacion, ayuda a q el sistema sea independiente de la creacion composicino o representacion de los objetos
+*encapsular el conocimiento de las clases concretas(se pueden crear instancias)
+*esconder el proceso de instanzacion
+Builder: separar la producción de un objeto complejo mediante diferente procesos de construcción.
+cuando aplica: objetos complejos, diferentes tipo deobjeto,diferentes representaciones deun mismo objeto
+director
+robots.
+consecuencias
+*encapsula el proceso de ensamblaje
+*una nueva miplemtacion solo creo un nuevo builder para q se encarga de una
+*multiples directores para reutilizar builders
+*el director solo da el producto final,como se crearno no se sabe
+
+Estructurales
+
+composición de clases para lograr estructuras mas grandes
+o para realizar(agregar) nuevas funcionalidades
+
+Estructural(composición de clases y objetos)
+Facade(solitud y como la manejo)-redireccionar 
+simplificando interacción cnoun subsistema complejo
+restringir a los subsistemas, solo solicitud al facade
+propósito: proveer una interfaz identificada a un set de interfaces de un subsistema,para q este sea mas sencillo de utilizar
+
+ejemplo: compiler-->compile()
+cuando aplica:
+*usuario simplifcarle la vista del programa
+*subsistemas entrada
+*desacoplando: la relacion de los clinets con los subsistemas
+
+consequencias
+*esconder al cliente los componentes del subsitema
+*bajo acoplamiento entreclientes y sistemas
+*complejo quitar
+
+Adapter
+PROPOSITO:clases o objetos incompatibles trabajar juntas(adptadores tomas de corriente)
+ESTRUCTURA: 
+colaboraciones crea un intermediario para realizar todas las funciones necesarias
+cuando aplica:
+*trabar clases incompatibles
+*reutilizar codigo
+consequencias class adapter
+*no trabajhr cuando se quiera trabajr con subcalse
+*nos permite sobreescribir
+consquncias on abjtec
+*add funcntionality to all adaptees
+*hrader to override adptee behavior
+
+
+Comportamiento(definir forma de interacción clases y objetos, o dividirse responsabilidades para cumplir ciertas o nuevas funcionalidades) 
+
+Observer
+
+propósito: definir una dependencia uno a muchos, objeto cambiar estado otros objetos notificados de forma automática
+
+stucture:
+
+colaboraciones:
+en algunos casos, el observado nosabe cuantos observadoes el tiene, para eso se crea el observer(hubo en cambio en mi, me basta o necesito mas informacion,okayt todo el estado especificado.
+
+cuando aplica:
+*abrtascion dos aspectos(elemtos depende de otro)
+*cambio de objeto en cambiar en otroas np se sabe cuantos son esos otros
+
+consequencias:
+*comunicacion massiva
+*decopla subjetc and observer
+*unexpected updates
+*is hard to for observers know what changed
+
+Chain of responsability
+
+proposito: evitar el acoplamiento entre el emisor y el receptor, se manda un mensaje corre el ciclo hasta que el objeto que tenga esa resposabilidad pueda cumplir esa funcion. multiples receptores->atender problema(disponibilidad)
+
+cuando aplica:
+
+*mas de un objeto para atender solicitud-_ se la manda a varios y escoge el que tenga disponibilidad
+*
+
+conseuqences
+*reduce el acoplamiento
+*sender and receiver no have explicit knowledge
+*adding flexibilidad funciones
+*no se garantiza de q se gestione la solicitud (nadie pudo atenderla)
+
