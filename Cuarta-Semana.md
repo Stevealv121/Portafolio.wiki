@@ -1,7 +1,4 @@
 3/3/2020
-Actividad
-
-Pequeña presentación en grupos acerca de los siguientes patrones de diseño:
 
 class diagram realization
 eje:choice block(popup o radiobutton)las dos clases terminan de hacer la implementacion de la interfaz(chioceblock) windows o linux
@@ -125,4 +122,52 @@ conseuqences
 *sender and receiver no have explicit knowledge
 *adding flexibilidad funciones
 *no se garantiza de q se gestione la solicitud (nadie pudo atenderla)
+
+# 5/3/2020
+
+Software Product Quality
+
+*Calidad en el proceso
+*Calidad en el producto especifico
+
+Quality Assurance(proceso)
+
+cum,pplir normas y estandares
+development or maintenance process
+
+producto cumple con los objetivos minimos.buemno pero no calidad
+
+Quality Control(valida calidad en el producto)
+
+Evaluar que cumple con las expectativa, rendimiento
+
+Testing(aseguramiento de la calidad)
+
+Actividad para calcular la calidad, ejecutar pruebas 
+
+ISO calidad: el grado de completar los requerimientos:
+*funcionales(carateriscas de funcionalidades del programa)(que quiero)
+*Non-funcionales(como quiero)(relacionados a calidad(eje:que tarde 5 segundos))
+
+ISO/IEC 9126-1 Software quality
+
+Cuatro parte
+*Modelo calidad: define atributos de calidad internos(staticos,codigo,arquitectura) y externos(comportamiento del software antes ciertas circunstancias
+*metricas internas
+*Metricas externas
+*Calidad en el usao de metrics
+
+Enfocado en qc(en el producto)
+
+<Categorias(externos e internos de calidad)
+funcionalidad: que tmabien esta en proporsion las herramientasa utliziadas
+Confiablidad: mantener rendimiento despues de un tiempo, similar al inicio
+Usanilidad: que tan facil sea de usar
+efficienxcy: que tab bien sea el uso de los recursos
+mantenibilidad: que tan facil odificil es hacerles cambios al software
+portabilidad: facilidad de un sistema para ejecutars en otro ambiente
+
+Para cumplir se establece métricas,para cada categoría
+
+Aiming for maintenability
 
