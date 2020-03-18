@@ -2,7 +2,7 @@
 
 ### Memory Layout
 
-![](memoryLayoutC.jpg)
+![](https://media.geeksforgeeks.org/wp-content/uploads/memoryLayoutC.jpg)
 
 Heap, stack
 
