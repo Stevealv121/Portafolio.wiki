@@ -2,6 +2,8 @@
 
 ### Memory Layout
 
+![](memoryLayoutC.jpg)
+
 Heap, stack
 
 estructura de ambas
