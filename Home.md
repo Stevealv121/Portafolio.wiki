@@ -7,7 +7,7 @@ Primer semana
 
 Segunda semana
 * [Febrero 18 - Heap & Stack](https://github.com/Stevealv121/Portafolio/wiki/Segunda-Semana#18220)
-* Febrero 20
+* [Febrero 20 - Punteros](https://github.com/Stevealv121/Portafolio/wiki/Segunda-Semana#20220)
 
 Tercera semana
 * Febrero 18
