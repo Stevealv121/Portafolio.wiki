@@ -15,6 +15,37 @@ Jerarquia de la memoria
 
 El trabajo del OS es abstraer esta jerarquia en un modelo util y despues administrarla.
 
+Operative system main functions
+* Process management
+* Memory management
+* File & Disk management
+* I/O management
+
+El OS se encuentra encima del hardware, provee un API para manejar la computadora y administra los recursos.
+
+### Memoria sin abstraccion
+
+Problema OS en la RAM: No existia seguridad para que otro programa sobreescribiera la memoria donde se alocaba el OS.
+
+**Multiprogramacion**
+
+* Intercambio: Guardar programa en disco, su estado actual, para despues cargar el otro programa.
+* Static relocation: Reacomodar el orden de los programos sumandole a todas la direccion de memoria.
+* Hilos: Los programas utilizaban el mismo espacio en memoria. En esa epoca solo pocos equipos soportaban esta opcion.
+
+### Bloques de Direcciones
+
+Registro base y limite.
+* Base: inicio del progroma en dirrecion de memoria
+* Limite: tamaño del programa
+
+Dynamic realocation- reasignacion de memoria por demanda.
+
+### Memoria Virtual
+
+Paginas con memoria fija.
+* Se reparten en cada programa
+* No importa el orden, ya que el MMU se encarga de administrarlas
  
 
 ### Actividad
