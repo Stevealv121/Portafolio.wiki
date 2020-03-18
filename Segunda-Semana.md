@@ -1,4 +1,7 @@
-18/2/20
+# 18/2/20
+
+### Memory Layout
+
 Heap, stack
 
 estructura de ambas
@@ -12,7 +15,7 @@ malloc
 realloc
 free
 
-20/2/20
+# 20/2/20
 continuacion punteros
 & operator
 * operator
