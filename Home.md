@@ -6,7 +6,7 @@ Primer semana
 * [Febrero 13 - Memoria y modelos](https://github.com/Stevealv121/Portafolio/wiki/Primer-semana#13220)
 
 Segunda semana
-* Febrero 18
+* [Febrero 18 - Heap & Stack](https://github.com/Stevealv121/Portafolio/wiki/Segunda-Semana#18220)
 * Febrero 20
 
 Tercera semana
