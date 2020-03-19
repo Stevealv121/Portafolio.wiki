@@ -14,8 +14,9 @@ Tercera semana
 * [Febrero 27 - UML](https://github.com/Stevealv121/Portafolio/wiki/Tercera-Semana#27220)
 
 Cuarta semana
-* Marzo 3
-* Marzo 5
+* [Marzo 3 - Design patterns](https://github.com/Stevealv121/Portafolio/wiki/Cuarta-Semana#3320)
+
+* [Marzo 5 - Software product quality]
 
 Quinta semana
 * Marzo 10
