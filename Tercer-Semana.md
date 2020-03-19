@@ -1,103 +1,111 @@
-25/2/20
-Main functions malloc,free c
+# 25/2/20
 
+Main functions malloc,free c
         
 Main functions free,new c++
 
-Memory management in java
+### Memory management in java
 
-main features
-*less bugs
-*slower
+Main features
+* less bugs, mas productivo
+* slower, gasta tiempo liberando bloques de memoria
 
-garbage collector
+Garbage collector
+* Lista/Grafo referenciando al heap
+* Making phase: Lista de referenciados y lista de los que no. 
+* Relocating phase: Variables sin referencia sin marcas, procede al proceso de desfragmentacion.
 
-little endian & big endian
+### Endianness
 
+Little endian & big endian
 
-27/2/20
-
-UML
-Lenguaje de modelado(standard), planos de software,SDLC(ciclo de vida), notacion formal para ing.computadores(architechts blueprints)
-Modelamos(simplificacion de la vida real, abstraccion)
-*comunicar la estructura y el comportamiento del sistema
-*ver y controlar la arquitectura
-*entender el sistema
-Asi podremos modelar el manejo de riesgo de nuestro software
-
-*Modelo funcional
-*dynamic model
-*object model
-
-Diagrama casos de usos(modelo funcional)
-
-transacciones entre los actores del sistema.
-comportamiento entre el sistema y los actores, manejo de mensajes
-include(dependencia, obligacion de ejecutar el caso de uso)
-extend una posibilidad de ejecutarlo
-association
-generalizacion(herencia)
-
-flujo basico
-flujos alternativos
-especificacion de casos de usos
-
-object model(diagrama de clases)
-metodos atributos, y su relacion
-*asocuin,dependencia y generalizacion
-entre dos clases el role name si se utiliza aso o gene
-y la multiplicidad
-
-balance planning & code
-be professional
-*project manangment
-*metodologias de software
-*standars frmaeworks
-*best precactices*
-*tools 
-muy relacionado con el paradigma programacion orientada a objetos
-
-[agregacion vs compositino](https://www.seas.es/blog/informatica/agregacion-vs-composicion-en-diagramas-de-clases-uml/)
+Big-endian is an order in which the "big end" (most significant value in the sequence) is stored first (at the lowest storage address). Little-endian is an order in which the "little end" (least significant value in the sequence) is stored first.
 
 
-Objetos
-*metodos
-*atributos
-*comunicacion mediante mensajes
+# 27/2/20
 
-encapsular el estado interno del objeto
-firma method name,parameters and return value
-el conjunto de motodos es la interfaz del objeto, los metodos encapsulados no forman parte de la interfaz
-
-clase me permite crear objetos apartir de la instanzacion mediante la instancia de la clase
-una instancia repressente el espacio en memoria
+### UML
+* Lenguaje de modelado(standard)
+* Planos de software
+* SDLC(ciclo de vida)
+* Notacion formal para ing.computadores (architects blueprints)
 
 
-Herencia, sub clase heredea de una clase padre, herededia todos los metodos excepto los privados
+Modelamos (simplificacion de la vida real, abstraccion)
+* Comunicar la estructura y el comportamiento del sistema
+* Ver y controlar la arquitectura
+* Entender el sistema
 
-clase abstracta una clase que no se le crea instancias, la clase padre se vuelve una abstraca, se vuelve una interfaz para las clases hijas, concrete class(clases hijas).
+Asi podremos modelar el manejo de riesgo de nuestro software.
 
-metodos no definos metodos asbtractros, las clases hijas van a definir el detalle de la implementacion
+* Modelo funcional
+* Dynamic model
+* Object model
 
-sobreescribir metodo heredado de un padre, comportamiento
+### Diagrama casos de usos(modelo funcional)
 
-sobre carga mas de un metodo con e mismo nombre pero diferenciado los valores del parametro.
+* Transacciones entre los actores del sistema.
+* Comportamiento entre el sistema y los actores, manejo de mensajes
+* include(dependencia, obligacion de ejecutar el caso de uso)
+* extend una posibilidad de ejecutarlo
+* association
+* generalizacion(herencia)
+
+* flujo basico
+* flujos alternativos
+* especificacion de casos de usos
+
+### Object model (diagrama de clases)
+* metodos atributos, y su relacion
+* asociasion,dependencia y generalizacionentre dos clases.
+* el role name si se utiliza aso. o gene. y la multiplicidad
+
+**Balance, planning & code**
+Be professional
+* Project manangment
+* Metodologias de software
+* Standars frmaeworks
+* Best practices*
+* Tools
+ 
+Muy relacionado con el paradigma programacion orientada a objetos.
+
+[agregacion vs composition](https://www.seas.es/blog/informatica/agregacion-vs-composicion-en-diagramas-de-clases-uml/)
 
 
-Polimorfismo: Aplicarle sobreescritura al metodo de la clase padre, aplica dynamic binding, relacion en tiempo de ejecucion.La sustitucion es llamada poliformismo.
+### Objetos
+* Metodos
+* Atributos
+* Comunicacion mediante mensajes
 
-composition: dos objetos trabajando juntos para obtener un resultado
+* Encapsular el estado interno del objeto
+* Firma method name,parameters and return value
+* el conjunto de metodos es la interfaz del objeto, los metodos encapsulados no forman parte de la interfaz
 
-sistema alta cohesion y bajo acoplamiento
+Clase me permite crear objetos apartir de la instanzacion mediante la instancia de la clase.
 
-acoplamiento: el grado de indepencia entre modulos y clases
-cohesion: grado de relacion de los elementos de cada clase. 
+Una instancia representa el espacio en memoria.
 
-es un sistema deberia tener relacion entre todos los modulos, depender de mucho de otro modulo mejor fusionarlos
+**Herencia**
+* Sub clase heredea de una clase padre
+* Hereda todos los metodos excepto los privados
 
-BC: Reducir el impacto de los cambios
+**Clase abstracta** una clase que no se le crea instancias, la clase padre se vuelve una abstracta, se vuelve una interfaz para las clases hijas, concrete class(clases hijas).
 
+* Metodos no definidos, metodos asbtractros
+* Las clases hijas van a definir el detalle de la implementacion
+* Sobreescribir metodo heredado de un padre, comportamiento
+* Sobre carga mas de un metodo con el mismo nombre pero diferenciado los valores del parametro.
 
+**Polimorfismo:** Aplicarle sobreescritura al metodo de la clase padre, aplica dynamic binding, relacion en tiempo de ejecucion. La sustitucion es llamada poliformismo.
 
+**Composition:** dos objetos trabajando juntos para obtener un resultado.
 
-                                                                                                         
+Best software: Sistema alta cohesion y bajo acoplamiento.
+
+* Acoplamiento: el grado de indepencia entre modulos y clases.
+* Cohesion: grado de relacion de los elementos de cada clase. 
+
+Un sistema deberia tener relacion entre todos los modulos, depender de mucho de otro modulo es mejor fusionarlos.
+
+BC: Reducir el impacto de los cambios.
