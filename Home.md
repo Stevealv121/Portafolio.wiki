@@ -10,8 +10,8 @@ Segunda semana
 * [Febrero 20 - Punteros](https://github.com/Stevealv121/Portafolio/wiki/Segunda-Semana#20220)
 
 Tercera semana
-* Febrero 25
-* Febrero 27
+* [Febrero 25 - Memory management in JAVA](https://github.com/Stevealv121/Portafolio/wiki/Tercera-Semana#25220)
+* [Febrero 27 - UML](https://github.com/Stevealv121/Portafolio/wiki/Tercera-Semana#27220)
 
 Cuarta semana
 * Marzo 3
