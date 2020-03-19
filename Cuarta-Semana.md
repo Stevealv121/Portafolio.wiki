@@ -1,173 +1,191 @@
-3/3/2020
+# 3/3/2020
 
-class diagram realization
-eje:choice block(popup o radiobutton)las dos clases terminan de hacer la implementacion de la interfaz(chioceblock) windows o linux
+Class diagram realization
+
+Eje: choice block(popup o radiobutton). Las dos clases terminan de hacer la implementacion de la interfaz(chioceblock) windows o linux.
 
 Diagrama de componentes
 
-Relación entre módulos
+* Relación entre módulos
+* Modulo: agrupamiento lógico de clases
 
-Modulo:agrupamiento lógico de clases
+Diagrama de producción (deployment diagram)
 
-Diagrama de producción(deployment diagram)
-
-componentes o paquetes que se debe de instalar a la hora de producción(lanzamiento o mantenimiento)
+* Componentes o paquetes que se debe de instalar a la hora de producción(lanzamiento o mantenimiento)
 
 Diagrama de secuencia
 
-se utiliza para formalizar el comportamiento de ámbito de un sistema, visualización para cumplir las funcionalidades del sistema(historia de usuario)
-eje: watch user relacion entre objetos para completar el funcionamiento del sistema.
+* Se utiliza para formalizar el comportamiento de ámbito de un sistema
+* Visualización para cumplir las funcionalidades del sistema(historia de usuario)
+* Eje: watch user relacion entre objetos para completar el funcionamiento del sistema.
 
-patrones de diseño
+### Patrones de diseño
 
-Regularidad discernible (algo identificable)
+Regularidad discernible (algo identificable). Solución re utilizable, relacionado a software. Da una guía.
 
-solución re utilizable relacionado a software
-Da una guía
+* Name
+* Context(problema)
+* Solucion
+* Consequencias
 
-*Name
-*Context(problema)
-*Solucion
-*Consequencias
+**Design pattern books** Design Patterns: Elements of Reusable Object-Oriented Software
 
-Design pattern books
+**Categoria**
 
-Categoria
+* Proposito: what pattern does, antes de ejecución,creational,structural,behevioral
+* Alcanze: para clases o para objetos,class, object en tiempo de ejecucion
 
-*Proposito: what pattern does en antes de ejecución,creational,structural,behevioral
-*aLCANZE: para clases o para objetos,class, object en tiempo de ejecucion
+### Creacional
 
-Creational;proceso de creacion de objetos(prtroceso previo).abstraer el proceso de instacion, ayuda a q el sistema sea independiente de la creacion composicino o representacion de los objetos
-*encapsular el conocimiento de las clases concretas(se pueden crear instancias)
-*esconder el proceso de instanzacion
-Builder: separar la producción de un objeto complejo mediante diferente procesos de construcción.
-cuando aplica: objetos complejos, diferentes tipo deobjeto,diferentes representaciones deun mismo objeto
-director
-robots.
-consecuencias
-*encapsula el proceso de ensamblaje
-*una nueva miplemtacion solo creo un nuevo builder para q se encarga de una
-*multiples directores para reutilizar builders
-*el director solo da el producto final,como se crearno no se sabe
+**Creational:** Proceso de creacion de objetos (proceso previo).
+* Abstraer el proceso de instacion, ayuda a que el sistema sea independiente de la creacion composicion o representacion de los objetos.
+* Encapsular el conocimiento de las clases concretas(se pueden crear instancias)
+* Esconder el proceso de instanzacion
 
-Estructurales
+Ejemplo
+ 
+**Builder:** separar la producción de un objeto complejo mediante diferente procesos de construcción.
 
-composición de clases para lograr estructuras mas grandes
-o para realizar(agregar) nuevas funcionalidades
+Cuando aplica:
+* objetos complejos
+* diferentes tipos de objetos
+* diferentes representaciones de un mismo objeto
+Eg: director robots.
+
+Consecuencias
+* Encapsula el proceso de ensamblaje
+* Una nueva implementacion, solo crea un nuevo builder que se encargue
+* Multiples directores para reutilizar builders
+* El director solo da el producto final, como se crearon no se sabe
+
+### Estructurales
+
+Composición de clases para lograr estructuras mas grandes
+o para realizar(agregar) nuevas funcionalidades.
 
 Estructural(composición de clases y objetos)
-Facade(solitud y como la manejo)-redireccionar 
-simplificando interacción cnoun subsistema complejo
-restringir a los subsistemas, solo solicitud al facade
-propósito: proveer una interfaz identificada a un set de interfaces de un subsistema,para q este sea mas sencillo de utilizar
 
-ejemplo: compiler-->compile()
-cuando aplica:
-*usuario simplifcarle la vista del programa
-*subsistemas entrada
-*desacoplando: la relacion de los clinets con los subsistemas
-
-consequencias
-*esconder al cliente los componentes del subsitema
-*bajo acoplamiento entreclientes y sistemas
-*complejo quitar
-
-Adapter
-PROPOSITO:clases o objetos incompatibles trabajar juntas(adptadores tomas de corriente)
-ESTRUCTURA: 
-colaboraciones crea un intermediario para realizar todas las funciones necesarias
-cuando aplica:
-*trabar clases incompatibles
-*reutilizar codigo
-consequencias class adapter
-*no trabajhr cuando se quiera trabajr con subcalse
-*nos permite sobreescribir
-consquncias on abjtec
-*add funcntionality to all adaptees
-*hrader to override adptee behavior
+**Facade**(solitud y como la manejo)-redireccionar
+ 
+* Simplificando interacción con un subsistema complejo
+* Restringir a los subsistemas, solo solicitud al facade
 
 
-Comportamiento(definir forma de interacción clases y objetos, o dividirse responsabilidades para cumplir ciertas o nuevas funcionalidades) 
+Propósito: proveer una interfaz identificada a un set de interfaces de un subsistema, para que este sea mas sencillo de utilizar. Ejemplo: compiler-->compile()
 
-Observer
+Cuando aplica:
+* Usuario simplifcarle la vista del programa
+* Subsistemas entrada
+* Desacoplando: la relacion de los clientes con los subsistemas
 
-propósito: definir una dependencia uno a muchos, objeto cambiar estado otros objetos notificados de forma automática
+Consequencias
+* Esconder al cliente los componentes del subsistema
+* Bajo acoplamiento entre clientes y sistemas
+* Complejo quitar
 
-stucture:
+**Adapter**
 
-colaboraciones:
-en algunos casos, el observado nosabe cuantos observadoes el tiene, para eso se crea el observer(hubo en cambio en mi, me basta o necesito mas informacion,okayt todo el estado especificado.
+PROPOSITO: clases o objetos incompatibles trabajar juntas (adptadores tomas de corriente).
 
-cuando aplica:
-*abrtascion dos aspectos(elemtos depende de otro)
-*cambio de objeto en cambiar en otroas np se sabe cuantos son esos otros
+ESTRUCTURA: colaboraciones, crea un intermediario para realizar todas las funciones necesarias.
 
-consequencias:
-*comunicacion massiva
-*decopla subjetc and observer
-*unexpected updates
-*is hard to for observers know what changed
+Cuando aplica:
+* Trabar clases incompatibles
+* Reutilizar codigo
 
-Chain of responsability
+Consecuencias( class adapter )
+* No trabajar cuando se quiera trabajar con subclase
+* Nos permite sobreescribir
 
-proposito: evitar el acoplamiento entre el emisor y el receptor, se manda un mensaje corre el ciclo hasta que el objeto que tenga esa resposabilidad pueda cumplir esa funcion. multiples receptores->atender problema(disponibilidad)
+Consecuencias( on object )
+* Add functionality to all adaptees
+* hrader to override adaptee behavior
 
-cuando aplica:
+### Comportamiento
 
-*mas de un objeto para atender solicitud-_ se la manda a varios y escoge el que tenga disponibilidad
-*
+Definir forma de interacción clases y objetos, o dividirse responsabilidades para cumplir ciertas o nuevas funcionalidades. 
 
-conseuqences
-*reduce el acoplamiento
-*sender and receiver no have explicit knowledge
-*adding flexibilidad funciones
-*no se garantiza de q se gestione la solicitud (nadie pudo atenderla)
+**Observer**
+
+Propósito: definir una dependencia uno a muchos, objeto cambiar estado otros objetos notificados de forma automática.
+
+Structure: /..
+
+Colaboraciones:
+
+En algunos casos, el observado no sabe cuantos observadoes el tiene, para eso se crea el observer (hubo en cambio en mi, me basta o necesito mas informacion,okay, todo el estado especificado).
+
+Cuando aplica:
+* Abstraccion dos aspectos (elementos depende de otro)
+* Cambio de objeto, en cambiar en otros no se sabe cuantos son esos otros
+
+Consequencias:
+* Comunicacion masiva
+* Decopla subject and observer
+* Unexpected updates
+* Is hard to, for observers know what changed
+
+**Chain of responsability**
+
+Proposito: evitar el acoplamiento entre el emisor y el receptor, se manda un mensaje corre el ciclo hasta que el objeto que tenga esa resposabilidad pueda cumplir esa funcion.
+
+Multiples receptores->atender problema(disponibilidad).
+
+Cuando aplica:
+* Mas de un objeto para atender solicitud-> se la manda a varios y escoge el que tenga disponibilidad
+
+Consecuencias:
+* Reduce el acoplamiento
+* Sender and receiver, dont have explicit knowledge
+* Adding flexibilidad, funciones
+* No se garantiza de que se gestione la solicitud (nadie pudo atenderla)
 
 # 5/3/2020
 
-Software Product Quality
+### Software Product Quality
 
-*Calidad en el proceso
-*Calidad en el producto especifico
+* Calidad en el proceso
+* Calidad en el producto especifico
 
-Quality Assurance(proceso)
+**Quality Assurance (proceso)**
 
-cum,pplir normas y estandares
-development or maintenance process
+* Cumplir normas y estandares
+* Development or maintenance process
 
-producto cumple con los objetivos minimos.buemno pero no calidad
+Producto cumple con los objetivos minimos/bueno, pero no calidad.
 
-Quality Control(valida calidad en el producto)
+**Quality Control (valida calidad en el producto)**
 
-Evaluar que cumple con las expectativa, rendimiento
+Evaluar que cumple con las expectativa, rendimiento.
 
-Testing(aseguramiento de la calidad)
+**Testing (aseguramiento de la calidad)**
 
-Actividad para calcular la calidad, ejecutar pruebas 
+Actividad para calcular la calidad, ejecutar pruebas. 
 
 ISO calidad: el grado de completar los requerimientos:
-*funcionales(carateriscas de funcionalidades del programa)(que quiero)
-*Non-funcionales(como quiero)(relacionados a calidad(eje:que tarde 5 segundos))
+* Funcionales (carateriscas de funcionalidades del programa)(**que quiero**)
+* Non-funcionales (**como quiero**)(relacionados a calidad(eje:que tarde 5 segundos))
 
-ISO/IEC 9126-1 Software quality
+**ISO/IEC 9126-1 Software quality**
 
-Cuatro parte
-*Modelo calidad: define atributos de calidad internos(staticos,codigo,arquitectura) y externos(comportamiento del software antes ciertas circunstancias
-*metricas internas
-*Metricas externas
-*Calidad en el usao de metrics
+Cuatro partes
+* Modelo calidad: define atributos de calidad **internos** (estaticos, codigo, arquitectura) y **externos** (comportamiento del software antes ciertas circunstancias).
+* Metricas internas
+* Metricas externas
+* Calidad en el uso de metricas
 
-Enfocado en qc(en el producto)
+Enfocado en QC (en el producto).
 
-<Categorias(externos e internos de calidad)
-funcionalidad: que tmabien esta en proporsion las herramientasa utliziadas
-Confiablidad: mantener rendimiento despues de un tiempo, similar al inicio
-Usanilidad: que tan facil sea de usar
-efficienxcy: que tab bien sea el uso de los recursos
-mantenibilidad: que tan facil odificil es hacerles cambios al software
-portabilidad: facilidad de un sistema para ejecutars en otro ambiente
+**Categorias (externos e internos de calidad)**
 
-Para cumplir se establece métricas,para cada categoría
+* Funcionalidad: que tambien esta en proporcion las herramientas utlizadas.
+* Confiablidad: mantener rendimiento despues de un tiempo, similar al inicio
+* Usabilidad: que tan facil sea de usar
+* Eficiencia: que tan bien sea el uso de los recursos
+* Mantenibilidad: que tan facil o dificil es hacerles cambios al software
+* Portabilidad: facilidad de un sistema para ejecutarse en otro ambiente
 
-Aiming for maintenability
+Para cumplir se establece métricas, para cada categoría.
+
+Aiming for maintenability.
 
