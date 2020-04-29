@@ -23,5 +23,5 @@ Quinta semana
 * Marzo 12
 
 Sexta semana
-* April 28
+* [Abril 28 - Repaso](https://github.com/Stevealv121/Portafolio/wiki/Sexta-Semana#28420)
 * Marzo 12
