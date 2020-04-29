@@ -33,7 +33,8 @@ References same thing as pointers
 
 JAVA - Garbage collector
 
-Actividades
+### Actividades
 
 Sopa de letras - modelo gestion de memoria
+
 Crucigrama - memory layout
