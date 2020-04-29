@@ -27,9 +27,13 @@ Always initialize your pointers
 
 Sharing pointers(shallow & deep copy)
 
-Arrays and Arithmetics
+Arrays and Arithmetic
 
 References same thing as pointers
 
 JAVA - Garbage collector
 
+Actividades
+
+Sopa de letras - modelo gestion de memoria
+Crucigrama - memory layout
