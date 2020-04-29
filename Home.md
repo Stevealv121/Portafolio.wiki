@@ -23,5 +23,5 @@ Quinta semana
 * Marzo 12
 
 Sexta semana
-* [Abril 28 - Repaso](https://github.com/Stevealv121/Portafolio/wiki/Sexta-Semana#28420)
+* [Abril 28 - Memory management summary](https://github.com/Stevealv121/Portafolio/wiki/Sexta-Semana#28420)
 * Marzo 12
