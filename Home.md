@@ -24,4 +24,4 @@ Quinta semana
 
 Sexta semana
 * [Abril 28 - Memory management summary](https://github.com/Stevealv121/Portafolio/wiki/Sexta-Semana#28420)
-* Marzo 12
+* [Abril 30 - OOP, UML summary](https://github.com/Stevealv121/Portafolio/wiki/Sexta-Semana#30420)
