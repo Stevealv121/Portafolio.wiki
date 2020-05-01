@@ -1,7 +1,7 @@
 # 28/04/2020
 Primera clase virtual
 
-Clase de repaso
+Clases de repaso
 
 Operative system
 
@@ -38,3 +38,19 @@ JAVA - Garbage collector
 Sopa de letras - modelo gestion de memoria
 
 Crucigrama - memory layout
+
+# 30/04/2020
+
+Actividades: Kahoot, gclassroom(complete)
+
+Object-Oriented Paradigm
+
+Unified Modeling Language(UML)
+Models:
+
+* Use Case Diagram
+* Component Diagram
+* Deployment Diagram
+* Sequence Diagram
+
+
