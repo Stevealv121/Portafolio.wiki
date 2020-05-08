@@ -71,3 +71,35 @@ All bout white box-?focus testing module software
 Asegurase de que sea automatizada y repetible. Faciles de utilizar.
 
 # 7/5/2020
+
+Actividades: kahoot,
+
+Algorithm(Pseudocode,Natural language, Formal Language)
+
+Concepts associated:
+* Finite
+* Precise
+* Input/output
+* Deterministic
+* Efficiency
+
+Good Measures, bad measures
+* Empirical(benchmark)
+* Simulational(Simulated data, test cases)
+* Analytical.Mathematical Model(Time & Space)
+
+Computational Complexity
+* Time complexity
+* Space complexity
+
+Constant time instructions
+
+
+
+
+
+
+
+
+
+
