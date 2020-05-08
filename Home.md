@@ -27,5 +27,5 @@ Sexta semana
 * [Abril 30 - OOP, UML summary](https://github.com/Stevealv121/Portafolio/wiki/Sexta-Semana#30042020)
 
 Septima semana
-* [May 5 - ](https://github.com/Stevealv121/Portafolio/wiki/Septima-Semana#552020)
-* [May 7 - OOP, UML summary](https://github.com/Stevealv121/Portafolio/wiki/Septima-Semana#752020)
+* [May 5 - Design Patterns](https://github.com/Stevealv121/Portafolio/wiki/Septima-Semana#552020)
+* [May 7 - Time complexity](https://github.com/Stevealv121/Portafolio/wiki/Septima-Semana#752020)
