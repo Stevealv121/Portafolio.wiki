@@ -27,5 +27,5 @@ Sexta semana
 * [Abril 30 - OOP, UML summary](https://github.com/Stevealv121/Portafolio/wiki/Sexta-Semana#30042020)
 
 Septima semana
-* [Abril 28 - Memory management summary](https://github.com/Stevealv121/Portafolio/wiki/Sexta-Semana#28420)
-* [Abril 30 - OOP, UML summary](https://github.com/Stevealv121/Portafolio/wiki/Sexta-Semana#30042020)
+* [May 5 - ](https://github.com/Stevealv121/Portafolio/wiki/Septima-Semana#552020)
+* [May 7 - OOP, UML summary](https://github.com/Stevealv121/Portafolio/wiki/Septima-Semana#752020)
